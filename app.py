@@ -31,14 +31,14 @@ AMBIANCES = {
     "Très facile": ("🐵", "On y va doucement", "#A04B00", "#FFC15E"),
 }
 
-st.set_page_config(page_title="صحتك", page_icon="logo.png")
+st.set_page_config(page_title="صحتك", page_icon="logo.png.jpeg")
 
 st.session_state.setdefault("messages", [])
 st.session_state.setdefault("conversation_id", "")
 st.session_state.setdefault("user", str(uuid.uuid4()))
 
 with st.sidebar:
-    st.image("logo.png", width=110)
+    st.image("logo.png.jpeg", width=110)
     st.title("صحتك")
     sombre = st.toggle("Mode sombre")
     mode = st.radio("Style d'explication", list(MODES))
